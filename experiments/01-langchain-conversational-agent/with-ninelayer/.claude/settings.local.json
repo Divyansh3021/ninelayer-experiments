@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ninelayer__ninelayer_deep_search"
+    ]
+  }
+}
